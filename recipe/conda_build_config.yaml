@@ -1,7 +1,6 @@
 libboost_devel: 
-  - 1.86
-  - 1.87
   - 1.88
+  - 1.90
 pin_run_as_build:
   libboost: x.x
   gemmi: x.x.x
